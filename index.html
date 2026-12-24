@@ -28,20 +28,21 @@ button:hover,.btn:hover{background:var(--sea)}
 
 <style>
 .hero{position:relative;overflow:hidden;background:linear-gradient(#ffc629,#ff9d2e)}
-.hero nav{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:4px 22px;padding:12px max(5vw,16px)}
+.hero nav{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:0 clamp(13px,2vw,22px);padding:12px max(5vw,16px)}
 .hero nav a{font-weight:700;min-height:44px;display:flex;align-items:center;text-decoration:none}.hero nav a:hover{text-decoration:underline}
 .hero header{position:relative;z-index:2;padding:clamp(20px,7vw,96px) max(5vw,16px) 0}
 .hero h1{font-size:clamp(52px,9.4vw,124px);line-height:.92}
 .hero header p{font-size:clamp(18px,1.8vw,22px);max-width:27ch;font-weight:600}
 .hero svg{position:absolute;right:0;bottom:0;height:100%;width:100%}
-body{background:var(--ink)}.hero{min-height:100vh;min-height:100svh}.hero .row{max-width:300px;pointer-events:auto}.hero header{pointer-events:none}.hero h1{font-size:clamp(52px,8.2vw,112px)}[data-s]{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}.hit{animation:spin .55s ease-out!important;transform-box:fill-box;transform-origin:center}@keyframes spin{40%{rotate:200deg;scale:1.25}to{rotate:360deg}}
+.hero{min-height:100vh;min-height:100svh}.hero .row{max-width:300px;pointer-events:auto}.hero header{pointer-events:none}.hero h1{font-size:clamp(52px,8.2vw,112px)}[data-s]{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}.hero .hit{animation:spin .55s ease-out!important;transform-box:fill-box;transform-origin:center}@keyframes spin{40%{rotate:200deg;scale:1.25}to{rotate:360deg}}
 .fly{animation:bob 5s ease-in-out infinite alternate}.fly:nth-of-type(2n){animation-duration:6.5s;animation-direction:alternate-reverse}
 @keyframes bob{to{translate:10px -16px;rotate:3deg}}
 .fly{transform-box:fill-box;transform-origin:center}
 @media(max-width:760px){.hero{display:flex;flex-direction:column}.hero svg{position:relative;display:block;flex:none;width:172vw;height:auto;margin:auto 0 0 -72vw}}
 </style>
 <section class="hero" id="top">
-<header><h1>Scott<br>Manke</h1><p>Also known as Baron Skatorthius von Doodooheimer. Drummer of Tornado Rider, painter, expert in barnyard noises.</p><p>His real website is still up in the air. Until it lands, tap anything in the storm.</p>
+<nav aria-label="Main"><a href="#drums">Drums</a><a href="#band">Tornado Rider</a><a href="#records">Records</a><a href="#watch">Watch</a><a href="#art">Art</a></nav>
+<header><h1>Scott<br>Manke</h1><p>Also known as Baron Skatorthius von Doodooheimer. Drummer of Tornado Rider, painter, expert in barnyard noises.</p><p>Go on, tap anything in the storm.</p>
 <div class="row"><a class="btn" href="https://www.instagram.com/skatogious/">@skatogious on Instagram</a><a class="btn" href="https://open.spotify.com/artist/6grCZ1cO14EVq8kZ3KnJyo">Tornado Rider on Spotify</a></div></header>
 <svg viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMax slice" role="group" aria-label="A dark tornado crossing a desert, carrying drums, cymbals, a cello, a bass guitar, a paintbrush and a clay pot, while a falcon flies past">
 <defs><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#7a2445"/><stop offset=".55" stop-color="#4a1738"/><stop offset="1" stop-color="#2b1026"/></linearGradient>
@@ -79,8 +80,115 @@ body{background:var(--ink)}.hero{min-height:100vh;min-height:100svh}.hero .row{m
 <!-- cactus -->
 <g role="button" tabindex="0" data-s="sheep" aria-label="Cactus that bleats" fill="none" stroke="#2f8583" stroke-width="26" stroke-linecap="round"><path d="M1130 660V545M1130 620H1092V585M1130 600H1166V568"/></g>
 </svg></section>
+
+<style>
+#drums{background:var(--ink);color:var(--paper)}
+.kit{display:block;width:100%;max-width:980px;margin:18px auto 0;touch-action:manipulation}
+.kit g[role]{cursor:pointer;transform-box:fill-box;transform-origin:center;transition:transform .09s}
+.kit .hit{transform:scale(1.07)}.kit text{font:700 19px "Familjen Grotesk",sans-serif;text-anchor:middle;pointer-events:none}
+#drums .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px 48px}
+#drums .row{justify-content:center}
+.pads button{background:var(--sky);border-color:var(--sky)}#beat{background:var(--red);border-color:var(--red);color:#fff}
+#drums small{display:block;text-align:center;margin-top:16px;font-size:15px}
+@media(max-width:600px){.kit text{font-size:27px}.key{display:none}}
+</style>
+<section class="band" id="drums"><div class="in">
+<div class="two"><h2>Sit down at the Baron's kit</h2><p>On stage with Tornado Rider, Scott was Baron Skatorthius von Doodooheimer. The band bio credits him with the "vengeance of a wind-weathered lightning captain" and real expertise in barnyard noises. Both are here to try.</p></div>
+<svg class="kit" viewBox="0 0 980 520" aria-label="Playable drum kit">
+<g stroke="#a98a9f" stroke-width="7" stroke-linecap="round"><path d="M150 262V480M150 440L110 492M150 440L190 492M262 90V480M815 140V480M815 440L775 492M815 440L855 492"/></g>
+<g role="button" tabindex="0" data-s="kick" aria-label="Kick drum"><circle cx="490" cy="350" r="146" fill="#e5342a"/><circle cx="490" cy="350" r="124" fill="#fff6dc"/><path d="M430 288Q490 322 552 286M446 320Q490 346 536 318M462 350Q492 368 520 348M476 378Q494 390 508 376M490 402L496 418" stroke="#2b1026" stroke-width="13" fill="none" stroke-linecap="round"/><text x="490" y="456" fill="#2b1026">Kick<tspan class="key"> (space)</tspan></text></g>
+<g role="button" tabindex="0" data-s="tom1" aria-label="High tom"><path d="M322 150V214A78 24 0 0 0 478 214V150Z" fill="#e5342a"/><ellipse cx="400" cy="150" rx="78" ry="28" fill="#fff6dc"/><text x="400" y="157" fill="#2b1026">Tom<tspan class="key"> (G)</tspan></text></g>
+<g role="button" tabindex="0" data-s="tom2" aria-label="Middle tom"><path d="M502 150V222A82 25 0 0 0 666 222V150Z" fill="#e5342a"/><ellipse cx="584" cy="150" rx="82" ry="29" fill="#fff6dc"/><text x="584" y="157" fill="#2b1026">Tom<tspan class="key"> (H)</tspan></text></g>
+<g role="button" tabindex="0" data-s="snare" aria-label="Snare drum"><path d="M242 318V368A92 27 0 0 0 426 368V318Z" fill="#56b3b0"/><ellipse cx="334" cy="318" rx="92" ry="31" fill="#fff6dc"/><text x="334" y="325" fill="#2b1026">Snare<tspan class="key"> (S)</tspan></text></g>
+<g role="button" tabindex="0" data-s="floor" aria-label="Floor tom"><path d="M590 318V448A98 29 0 0 0 786 448V318Z" fill="#e5342a"/><ellipse cx="688" cy="318" rx="98" ry="33" fill="#fff6dc"/><text x="688" y="325" fill="#2b1026">Floor<tspan class="key"> (J)</tspan></text></g>
+<g role="button" tabindex="0" data-s="hat" aria-label="Hi-hat"><ellipse cx="150" cy="262" rx="102" ry="24" fill="#c98713"/><ellipse cx="150" cy="248" rx="102" ry="24" fill="#ffc629"/><text x="150" y="255" fill="#2b1026">Hat<tspan class="key"> (A)</tspan></text></g>
+<g role="button" tabindex="0" data-s="crash" aria-label="Crash cymbal"><ellipse cx="262" cy="78" rx="138" ry="32" transform="rotate(-9 262 78)" fill="#ffc629"/><text x="262" y="85" fill="#2b1026">Crash<tspan class="key"> (D)</tspan></text></g>
+<g role="button" tabindex="0" data-s="ride" aria-label="Ride cymbal"><ellipse cx="790" cy="130" rx="156" ry="37" transform="rotate(10 790 130)" fill="#ffc629"/><text x="790" y="137" fill="#2b1026">Ride<tspan class="key"> (K)</tspan></text></g>
+</svg>
+<div class="row pads"><button id="beat" aria-pressed="false">Start a beat</button><button data-s="cow">Cow</button><button data-s="pig">Pig</button><button data-s="sheep">Sheep</button><button data-s="rooster">Rooster</button></div>
+<small>Tap or use the keys. Sounds are made in your browser, not recordings of Scott.</small>
+</div></section>
+
+<style>
+#band{background:var(--sea)}
+#band .top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:8px 56px}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin:44px 0 0;border-block:4px solid var(--ink)}
+.trio div{padding:22px 24px 26px 0}.trio p{margin-top:8px}.trio b{color:#a81712}
+ol{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:28px 22px}
+ol b{font:400 38px/1 "Bowlby One",Impact,sans-serif;display:block;margin-bottom:8px}
+</style>
+<section class="band" id="band"><div class="in">
+<div class="top"><h2>Tornado Rider: a cello, a bass and Scott</h2><div><p style="margin-top:0">Cellist Rushad Eggleston started the trio in Oakland in 2008, after two decades on cello and a growing taste for distortion. Scott hadn't played drums before. He'd grown up on banjo and had been repairing and building guitars.</p><p>They rehearsed in a basement with just enough space for Scott's drums, an amp and a small trampoline, then took it out in costume: songs about falcons, cacti and goat gods, played loud. In 2008, a reporter caught Scott asking, "Anyone have a cape?" He then put on a Moses beard.</p></div></div>
+<div class="trio">
+<div><h3>Scott Manke</h3><p><b>Drums and vocals</b><br>Baron Skatorthius von Doodooheimer</p></div>
+<div><h3>Rushad Eggleston</h3><p><b>Electric cello and lead vocals</b><br>The Cello Panther</p></div>
+<div><h3>Graham Terry</h3><p><b>Bass and vocals</b><br>Grameecious the Black</p></div></div>
+<ol>
+<li><b>2008</b>The trio forms in Oakland.</li>
+<li><b>2009</b>First album, Do You Have Time...?</li>
+<li><b>2010</b>A fall tour of more than 20 shows, from Florida and Boston to Wyoming. Someone shoots out a van tire. They still make Thanksgiving weekend in Monterey.</li>
+<li><b>2011</b>Second album, Jark Matter.</li>
+<li><b>2012</b>The Boom Boom Room in San Francisco, with Cuddle Magic, plus Magfest.</li>
+<li><b>2014</b>Back on stage at Magnolia Fest in Live Oak, Florida.</li></ol>
+</div></section>
+
+<style>
+#records{background:var(--red);color:#fff}
+.rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:48px 56px;margin-top:36px}
+.rec article{display:grid;grid-template-columns:minmax(110px,190px) 1fr;gap:24px;align-items:start}
+.rec svg{width:100%;display:block}.rec p{margin-top:8px}
+.rec ul{list-style:none;margin:14px 0 0;padding:0}.rec li{padding:7px 0;border-top:2px solid #ffffff66;font-weight:600}
+@media(max-width:480px){.rec article{grid-template-columns:1fr}.rec svg{width:170px}}
+</style>
+<section class="band" id="records"><div class="in"><h2>Two records to play loud</h2>
+<div class="rec">
+<article><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" fill="#2b1026"/><g fill="none" stroke="#6b3a5d" stroke-width="1.5"><circle cx="100" cy="100" r="86"/><circle cx="100" cy="100" r="74"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="50"/></g><circle cx="100" cy="100" r="38" fill="#ffc629"/><path d="M100 82C88 72 74 84 80 102C84 116 94 120 100 116C106 120 116 116 120 102C126 84 112 72 100 82ZM100 82Q100 72 108 68" fill="#ff9d2e" stroke="#2b1026" stroke-width="3"/></svg>
+<div><h3>Do You Have Time...?</h3><p>2009. Songs include:</p><ul><li>Bison Land</li><li>Golden Apple Dance</li><li>Mountain Jumper</li><li>Friendly Bunny</li><li>Paranoidness and Pain</li><li>Before the Show Was Over</li></ul><div class="row"><a class="btn" href="https://www.deezer.com/us/album/650069">Hear it on Deezer</a></div></div></article>
+<article><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" fill="#2b1026"/><g fill="none" stroke="#6b3a5d" stroke-width="1.5"><circle cx="100" cy="100" r="86"/><circle cx="100" cy="100" r="74"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="50"/></g><circle cx="100" cy="100" r="38" fill="#8fd6d2"/><path d="M100 126V76M100 112H84V96M100 104H116V90" stroke="#2f6d6b" stroke-width="10" stroke-linecap="round" fill="none"/></svg>
+<div><h3>Jark Matter</h3><p>2011. Songs include:</p><ul><li>I'm a Falcon</li><li>Sawed-Off Heads</li><li>Search Warden</li><li>Lonely Electric Cactus</li><li>The Goat God</li><li>Giant Tree Man</li></ul><div class="row"><a class="btn" href="https://www.deezer.com/us/album/1229585">Hear it on Deezer</a></div></div></article>
+</div><div class="row"><a class="btn" href="https://open.spotify.com/artist/6grCZ1cO14EVq8kZ3KnJyo">Tornado Rider on Spotify</a><a class="btn" href="https://soundcloud.com/tornadorider-music/sets/do-you-have-time-1">SoundCloud</a><a class="btn" href="https://myspace.com/tornadoriderband">Myspace (really)</a></div></div></section>
+
+<style>
+#watch{background:var(--sky)}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 40px;margin-top:36px}
+.vids a{display:block;text-decoration:none}.vids svg{display:block;width:100%;border:4px solid var(--ink)}.vids h3{margin-top:16px}.vids a:hover h3{text-decoration:underline}.vids p{margin-top:6px}
+</style>
+<section class="band" id="watch"><div class="in"><h2>See them in full costume</h2><div class="vids">
+<a href="https://www.youtube.com/watch?v=501Fm8G16Vk"><svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#e5342a"/><path d="M160 52C118 18 66 60 88 122C100 162 140 176 160 162C180 176 220 162 232 122C254 60 202 18 160 52Z" fill="#ff9d2e"/><path d="M160 52Q160 22 186 10" stroke="#fff6dc" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="160" cy="90" r="34" fill="#fff6dc"/><path d="M149 70V110L183 90Z" fill="#2b1026"/></svg><h3>Golden Apple Dance</h3><p>The band's first official music video, on YouTube.</p></a>
+<a href="https://www.youtube.com/watch?v=-pc5RqtAlPQ"><svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#2f8583"/><path d="M40 0L110 180H-10ZM280 0L330 180H210ZM160 0L240 180H80Z" fill="#ffc629" opacity=".85"/><path d="M0 180V160Q20 138 40 160Q62 134 84 160Q108 138 130 160Q152 136 174 160Q198 136 220 160Q244 136 264 160Q290 138 320 160V180Z" fill="#2b1026"/><circle cx="160" cy="90" r="34" fill="#fff6dc"/><path d="M149 70V110L183 90Z" fill="#2b1026"/></svg><h3>Live at Magfest</h3><p>Golden Apple Dance on stage in 2012, on YouTube.</p></a>
+</div></div></section>
+
+<style>
+#art{background:var(--paper)}
+#art .top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:8px 56px}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,2.5vw,32px);margin-top:36px}
+.wall button{all:unset;box-sizing:border-box;cursor:pointer;background:#fff;border:clamp(6px,1vw,12px) solid var(--ink);box-shadow:0 10px 0 #e9d6a4;aspect-ratio:4/5;display:block}
+.wall button:focus-visible{outline:4px solid var(--red);outline-offset:4px}.wall svg{width:100%;height:100%;display:block}
+@media(max-width:600px){.wall{grid-template-columns:1fr 1fr}.wall button:first-child{grid-column:1/-1;aspect-ratio:1}}
+</style>
+<section class="band" id="art"><div class="in"><div class="top"><h2>Away from the drums, he paints</h2><div><p style="margin-top:0">Scott studied ceramics at UC Santa Barbara and kept painting afterward. When the East Bay Express visited in 2010, his abstract prints were up in the living room, and the writer thought of Rorschach tests.</p><p>Here's a wall in that spirit. Tap a frame to fold the paper again.</p></div></div>
+<div class="wall" id="wall"></div>
+<div class="row"><button id="ink">Re-ink all three</button></div>
+<p style="font-size:15px">These blots are drawn by the page. They aren't Scott's own work.</p></div></section>
+
+<style>footer{background:var(--ink);color:var(--paper)}footer .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 56px}footer ul{list-style:none;margin:0;padding:0}footer li a{display:inline-flex;min-height:44px;align-items:center}</style>
+<footer class="band"><div class="in"><div><h2>Read more</h2><p>Made by a friend of Scott's, from published interviews, listings and band bios.</p><p><a href="#top">Back to the top</a></p></div>
+<ul><li><a href="https://www.instagram.com/skatogious/">Scott on Instagram: @skatogious</a></li><li><a href="https://eastbayexpress.com/ferocious-tornado-rider-1/">East Bay Express: Ferocious Tornado Rider (2010)</a></li><li><a href="https://www.montereycountynow.com/entertainment/music/a-tornado-rider-update-as-the-group-visits-for-thanksgiving/article_977c37a8-a909-5469-a6a8-3bca73623f84.html">Monterey County Weekly: the 2010 tour</a></li><li><a href="https://www.montereycountynow.com/news/cover/monterey-county-s-most-ambitious-musicians-seize-south-by-southwest/article_d2f1ea26-5dad-571c-8f00-e115f35ed8e6.html">Monterey County Weekly: Tornado Rider at South by Southwest</a></li><li><a href="https://www.montereycountynow.com/news/cover/rushad-eggleston-s-ability-to-rally-a-crowd-makes-him-monterey-county-s-first-supernatural/article_07115079-33c9-5e66-a99a-a11229a0d056.html">Monterey County Weekly: Magic Elf (2008)</a></li><li><a href="https://do512.com/artists/tornado-rider">Do512: band bio and stage names</a></li><li><a href="https://dothebay.com/events/2012/5/3/tornado-rider-plus-cuddle-magic">DoTheBay: Boom Boom Room, 2012</a></li><li><a href="https://www.discogs.com/artist/1968222-Scott-Manke">Scott on Discogs</a></li></ul></div></footer>
+
 <script>
 {
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+// Ink blots: random circles fused by a blur filter, mirrored down the fold
+const inks=['#2b1026','#e5342a','#2f8583','#d97706'],R=(a,b)=>a+Math.random()*(b-a);
+const blot=i=>{let c='',s='';const main=inks[i%4],alt=inks[(i+1+Math.floor(R(0,3)))%4];
+ for(let k=0;k<5;k++){let x=R(0,14),y=R(50,200),a=R(-1.3,1.3),r=R(13,25);for(let n=0;n<13;n++){c+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="${k==4?alt:main}"/>`;a+=R(-.7,.7);x=Math.min(76,Math.max(0,x+Math.cos(a)*r*.65));y=Math.min(212,Math.max(38,y+Math.sin(a)*r*.65));r=Math.max(4,r*R(.8,1.06))}}
+ for(let k=0;k<16;k++)s+=`<circle cx="${R(8,90).toFixed(1)}" cy="${R(22,228).toFixed(1)}" r="${R(.7,3).toFixed(1)}" fill="${main}"/>`;
+ const h=`<g filter="url(#goo${i})">${c}</g>${s}`;
+ return `<svg viewBox="0 0 200 250" aria-hidden="true"><filter id="goo${i}" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 22 -9"/></filter><g transform="translate(100)">${h}</g><g transform="translate(100) scale(-1 1)">${h}</g></svg>`};
+const wall=$('#wall');wall.innerHTML=[0,1,2].map(i=>`<button aria-label="Ink blot ${i+1}, tap for a new one">${blot(i)}</button>`).join('');
+const frames=[...wall.children];frames.forEach((b,i)=>b.onclick=()=>b.innerHTML=blot(i));
+$('#ink').onclick=()=>frames.forEach(b=>b.click());
+
 // Sounds, all synthesised
 let ac,out,nb;
 const boot=()=>{if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();out=ac.createDynamicsCompressor();out.connect(ac.destination);nb=ac.createBuffer(1,ac.sampleRate*2,ac.sampleRate);const d=nb.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}if(ac.state!='running')ac.resume()};
@@ -91,9 +199,18 @@ const noise=(t,ty,f,d,v)=>{const n=ac.createBufferSource();n.buffer=nb;n.loop=tr
 const voice=(t,pts,d,v,f,q,vr,vd)=>{const o=ac.createOscillator();o.type='sawtooth';pts.forEach(([a,h],i)=>i?o.frequency.linearRampToValueAtTime(h,t+a*d):o.frequency.setValueAtTime(h,t));const e=env(t,v,d,.06);o.connect(filt('bandpass',f,q,e));o.connect(filt('lowpass',f*.7,1,e));if(vr){const l=ac.createOscillator(),g=ac.createGain();l.frequency.value=vr;g.gain.value=vd;l.connect(g);g.connect(o.frequency);l.start(t);l.stop(t+d)}o.start(t);o.stop(t+d)};
 const S={cello:t=>voice(t,[[0,98],[.3,147],[.6,131],[1,98]],1.4,.6,700,1.5,6,3),bass:t=>{voice(t,[[0,82],[1,80]],.7,.7,300,1);voice(t+.22,[[0,110],[1,108]],.7,.7,300,1)},sticks:t=>[0,.18,.36,.54].forEach(k=>tone(t+k,1900,1500,.05,.5)),kick:t=>{tone(t,150,42,.45,1);noise(t,'lowpass',1800,.03,.4)},snare:t=>{tone(t,230,160,.14,.5);noise(t,'highpass',1500,.22,.6)},hat:t=>noise(t,'highpass',8000,.07,.4),tom1:t=>tone(t,260,150,.35,.8),tom2:t=>tone(t,200,110,.4,.8),floor:t=>tone(t,140,70,.55,.9),crash:t=>{noise(t,'highpass',4500,1.5,.5);noise(t,'bandpass',7000,.7,.3)},ride:t=>{noise(t,'highpass',7500,.6,.22);tone(t,3100,3080,.35,.05)},
 cow:t=>voice(t,[[0,120],[.25,175],[.7,165],[1,105]],1.5,.7,520,2,5,3),pig:t=>[0,.2,.42].forEach(k=>voice(t+k,[[0,130],[.4,210],[1,90]],.17,.8,900,2,34,60)),sheep:t=>voice(t,[[0,360],[.3,400],[1,330]],1,.55,1300,3,9,38),rooster:t=>[[0,.18,520,640],[.2,.16,680,700],[.38,.18,600,760],[.6,.85,900,480]].forEach(([k,d,a,b])=>voice(t+k,[[0,a],[.3,Math.max(a,b)*1.08],[1,b]],d,.5,1700,2,14,14))};
-const all=[...document.querySelectorAll('[data-s]')];
-const play=e=>{boot();S[e.dataset.s](ac.currentTime+.005);e.classList.remove('hit');e.getBoundingClientRect();e.classList.add('hit')};
-all.forEach(e=>{e.onmousedown=v=>v.preventDefault();e.onclick=()=>play(e);e.onkeydown=v=>{if(v.key=='Enter'||v.key==' '){v.preventDefault();play(e)}};e.onanimationend=v=>v.animationName=='spin'&&e.classList.remove('hit')});
+const flash=k=>all(`.kit [data-s=${k}]`).forEach(e=>{e.classList.add('hit');setTimeout(()=>e.classList.remove('hit'),100)});
+const play=k=>{boot();S[k](ac.currentTime+.005);flash(k)};
+all('.hero [data-s]').forEach(e=>{const go=()=>{play(e.dataset.s);e.classList.remove('hit');e.getBoundingClientRect();e.classList.add('hit')};e.onmousedown=v=>v.preventDefault();e.onclick=go;e.onkeydown=v=>{if(v.key=='Enter'||v.key==' '){v.preventDefault();v.stopPropagation();go()}};e.onanimationend=v=>v.animationName=='spin'&&e.classList.remove('hit')});
+all('#drums [data-s]').forEach(e=>{const k=e.dataset.s;if(e.tagName=='BUTTON')e.onclick=()=>play(k);else{e.onpointerdown=()=>play(k);e.onkeydown=v=>{if(v.key=='Enter'){v.preventDefault();play(k)}}}});
+const keys={' ':'kick',s:'snare',a:'hat',g:'tom1',h:'tom2',j:'floor',d:'crash',k:'ride'};
+let near=false;new IntersectionObserver(e=>near=e[0].isIntersecting,{threshold:.2}).observe($('.kit'));
+addEventListener('keydown',e=>{const k=keys[e.key.toLowerCase()];if(!k||!near||e.repeat||e.metaKey||e.ctrlKey||e.altKey||(e.key==' '&&e.target.closest('button,a')))return;e.preventDefault();play(k)});
+// Beat: 16 steps at 150 bpm
+const pat={kick:[0,3,6,8,11],snare:[4,12],hat:[0,2,4,6,8,10,12,14],floor:[14,15],crash:[0]};
+let timer,step=0,bar=0;const bt=$('#beat');
+const stop=()=>{clearInterval(timer);timer=0;bt.textContent='Start a beat';bt.setAttribute('aria-pressed','false')};
+bt.onclick=()=>{if(timer)return stop();step=bar=0;const tick=()=>{for(const k in pat)if(pat[k].includes(step)&&!(k=='crash'&&bar%4)&&!(k=='floor'&&bar%4!=3))play(k);if(++step>15){step=0;bar++}};boot();tick();timer=setInterval(tick,100);bt.textContent='Stop the beat';bt.setAttribute('aria-pressed','true')};
+document.addEventListener('visibilitychange',()=>document.hidden&&timer&&stop());
 }
-</script>
-</body></html>
+</script></body></html>
